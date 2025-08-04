@@ -1,0 +1,9 @@
+# Ignore large files or sensitive content
+data/hotel_bookings.csv
+
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+
+# Ignore environment files
+.env/
